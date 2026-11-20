@@ -1,9 +1,7 @@
 ## Practical Projects and Experience
--Integration of Theoretical and Practical Knowledge: The executed projects make it possible to connect solid theoretical knowledge directly with practice. This helps to better understand complex concepts and apply them purposefully in real-world situations.
-
--Skill Development: These projects contribute significantly to the continuous development of skills such as programming, design, analysis, and problem-solving. These practical experiences are essential for sustainable success in the IT field.
-
--Teamwork: Many projects require close collaboration within a team. This promotes the continuous development of communication, cooperation, and leadership skills in professional environments.
+- Theory into Practice: I apply architecture, design, and engineering concepts to real-world builds, focusing on reliable and maintainable solutions.
+- Problem Solving: Each project has helped me sharpen implementation, technical analysis, and debugging through concrete challenges.
+- Team Collaboration: Experienced working in collaborative teams, aligning on deliverables, communicating technical decisions, and stepping up to lead when needed.
 
 
 <p align='left'>
